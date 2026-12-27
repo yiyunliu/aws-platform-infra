@@ -1,0 +1,3 @@
+* Miscellaneous AWS Infrastructure code
+Currently the repo contains whatever Terraform script I need to run
+github actions that deploy to AWS in a secure way.
