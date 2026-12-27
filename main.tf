@@ -86,6 +86,7 @@ data "aws_iam_policy_document" "homepage_perm" {
   statement {
     actions = [
       "s3:PutObject",
+      "s3:PutObjectAcl",
       "s3:DeleteObject",
     ]
     resources = [
